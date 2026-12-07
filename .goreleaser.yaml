@@ -15,6 +15,8 @@ builds:
     ldflags:
       - -s
       - -w
+      # Reported as service.version on self-telemetry (backport of upstream #6016, patches/0001-set-service-version-on-telemetry-resource.patch).
+      - -X github.com/open-telemetry/opentelemetry-operator/cmd/otel-allocator/internal/version.version={{ .Version }}
     flags:
       - -trimpath
     goos:
