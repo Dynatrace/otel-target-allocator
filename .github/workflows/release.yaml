@@ -142,7 +142,7 @@ jobs:
           path: ./dist
 
       - name: Send release notification
-        uses: Dynatrace/dynatrace-otel-collector/.github/actions/send-release-notification@af63f8f4803400bc9295a04f565afd4cc1c3f0c4 # v0.61.0
+        uses: Dynatrace/dynatrace-otel-collector/.github/actions/send-release-notification@0b6797dc0854bf5b7d40443a9059f4ef5e74a800 # v0.62.0
         with:
           component: otel-target-allocator
           ghcr_prefix: ghcr.io/dynatrace/otel-target-allocator/target-allocator
